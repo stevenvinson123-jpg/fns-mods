@@ -5,15 +5,6 @@
       "name": "🌐 Voice Chat",
       "desc": "Голосовой чат",
       "source": "url",
-      "target": "https://raw.githubusercontent.com/stevenvinson123-jpg/fns-mods/main/files/9f3d74_voicechat-fabric-1.21.11-2.6.26.jar",
-      "owner": "9b512de748d44d99b386af670920353e",
-      "item_id": "d830bbbb40c4"
-    },
-    {
-      "slug": "voice-chat",
-      "name": "🌐 Voice Chat",
-      "desc": "Голосовой чат",
-      "source": "url",
       "target": "https://raw.githubusercontent.com/stevenvinson123-jpg/fns-mods/main/files/af515c_voicechat-fabric-1.21.11-2.6.26.jar",
       "owner": "9b512de748d44d99b386af670920353e",
       "item_id": "e44dbd59cfd0"
