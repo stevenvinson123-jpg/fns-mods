@@ -10,5 +10,15 @@
       "item_id": "e44dbd59cfd0"
     }
   ],
-  "resourcepacks": []
+  "resourcepacks": [
+    {
+      "slug": "owner-by",
+      "name": "🌐 owner by",
+      "desc": "boost pvp 1.21.11",
+      "source": "url",
+      "target": "https://raw.githubusercontent.com/stevenvinson123-jpg/fns-mods/main/files/item_0ce0b43c5f.zip",
+      "owner": "9b512de748d44d99b386af670920353e",
+      "item_id": "1c574f6f2c0a"
+    }
+  ]
 }
